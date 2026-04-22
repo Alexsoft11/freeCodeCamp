@@ -161,7 +161,7 @@
     "core-js": "2.6.12",
     "dotenv": "16.4.5",
     "gatsby-plugin-webpack-bundle-analyser-v2": "1.1.32",
-    "i18next-fs-backend": "2.6.0",
+    "i18next-fs-backend": "2.6.4",
     "jest-json-schema-extended": "1.0.1",
     "joi": "17.12.2",
     "js-yaml": "4.1.0",
